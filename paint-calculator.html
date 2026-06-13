@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interior Paint Calculator (2026) — Gallons, Coverage & Paint Job Cost | BuildTally</title>
+<meta name="description" content="Free interior paint calculator: get exact gallons needed by room size, coats, doors and windows, plus a real pro paint-job cost estimate. No signup. Updated 2026.">
+<link rel="canonical" href="https://buildtally.com/paint-calculator.html">
+<meta property="og:title" content="Interior Paint Calculator (2026)">
+<meta property="og:description" content="Exact gallons of paint + cost to hire a painter for your room. Free, instant, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildtally.com/paint-calculator.html">
+<style>
+:root{
+  --bg:#0f1419;--card:#fff;--ink:#16202b;--muted:#5b6b7b;--line:#e3e8ee;
+  --brand:#1b8a5a;--brand-d:#136844;--accent:#f4a623;--soft:#f6f8fa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.6}
+header{background:var(--bg);color:#fff;padding:14px 20px}
+header .wrap{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+nav{margin-left:auto;font-size:14px;opacity:.85}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+main{max-width:1040px;margin:0 auto;padding:24px 20px 60px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.5px;margin-bottom:8px}
+.sub{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:680px}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:780px){.app{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.tab{flex:1;padding:10px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px;color:var(--muted);text-align:center}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.row{display:flex;gap:12px}
+.row>div{flex:1}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:15px;font-family:inherit}
+input:focus,select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+.result{background:var(--soft);border-radius:12px;padding:20px;margin-top:6px}
+.result h3{font-size:15px;color:var(--muted);font-weight:600;margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
+.big{font-size:38px;font-weight:800;color:var(--brand-d);letter-spacing:-1px}
+.big small{font-size:16px;color:var(--muted);font-weight:600}
+.line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.line:last-child{border:none}
+.line b{font-weight:700}
+.range{display:flex;gap:10px;margin-top:6px}
+.range div{flex:1;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.range .lab{font-size:12px;color:var(--muted)}
+.range .val{font-size:20px;font-weight:800;color:var(--ink)}
+.range .mid{border-color:var(--brand);background:#f0faf5}
+.cta{display:block;background:var(--accent);color:#1a1300;text-decoration:none;text-align:center;font-weight:700;padding:14px;border-radius:10px;margin-top:18px}
+.cta.lead{background:var(--brand);color:#fff}
+.aff{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+.shop{margin-top:16px}
+.shop a{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);margin-bottom:8px;font-size:14px}
+.shop a:hover{border-color:var(--brand)}
+.shop .price{color:var(--brand-d);font-weight:700}
+section.guide{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:28px}
+section.guide h2{font-size:22px;margin:18px 0 8px}
+section.guide h2:first-child{margin-top:0}
+section.guide p{margin-bottom:10px;color:#2b3a48}
+.faq dt{font-weight:700;margin-top:16px}
+.faq dd{color:#2b3a48}
+footer{background:var(--bg);color:#9fb0c0;font-size:13px;padding:30px 20px;margin-top:40px}
+footer .wrap{max-width:1040px;margin:0 auto}
+footer a{color:#cdd9e4}
+.disc{background:#fff8e9;border:1px solid #f0dca8;border-radius:10px;padding:12px 14px;font-size:13px;color:#6b5618;margin-bottom:20px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Build<span>Tally</span></div>
+  <nav><a href="index.html">Calculators</a><a href="index.html">Guides</a></nav>
+</div></header>
+
+<main>
+  <div class="crumbs"><a href="index.html">Home</a> › <a href="index.html">Painting</a> › Paint Calculator</div>
+  <h1>Interior Paint Calculator</h1>
+  <p class="sub">Enter your room size to get the exact number of gallons you need — coats, doors, and windows included — plus a real-world estimate of what it costs to hire a pro to paint the room.</p>
+
+  <div class="disc">Estimates use 2026 U.S. average material and labor prices. Local prices vary — always confirm with a supplier or contractor quote.</div>
+
+  <div class="app">
+    <!-- INPUT CARD -->
+    <div class="card">
+      <div class="tabs">
+        <div class="tab active" data-mode="material" onclick="setMode('material')">🎨 Paint I need</div>
+        <div class="tab" data-mode="cost" onclick="setMode('cost')">💵 Cost to hire a pro</div>
+      </div>
+
+      <div class="row">
+        <div><label>Room length (ft)</label><input id="len" type="number" value="12" min="1" oninput="calc()"></div>
+        <div><label>Room width (ft)</label><input id="wid" type="number" value="12" min="1" oninput="calc()"></div>
+      </div>
+      <div class="row">
+        <div><label>Ceiling height (ft)</label><input id="hgt" type="number" value="8" min="1" oninput="calc()"></div>
+        <div><label>Number of coats</label>
+          <select id="coats" onchange="calc()">
+            <option value="1">1 coat</option>
+            <option value="2" selected>2 coats (recommended)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="materialInputs">
+        <div class="row">
+          <div><label>Doors</label><input id="doors" type="number" value="1" min="0" oninput="calc()"></div>
+          <div><label>Windows</label><input id="windows" type="number" value="2" min="0" oninput="calc()"></div>
+        </div>
+        <div class="hint">We subtract 21 sq ft per door and 15 sq ft per window from the wall area.</div>
+      </div>
+
+      <div id="costInputs" style="display:none">
+        <label>Job scope</label>
+        <select id="scope" onchange="calc()">
+          <option value="1.50,2.25,3.25" selected>Walls only</option>
+          <option value="2.50,3.50,5.00">Walls + ceiling + trim</option>
+        </select>
+        <div class="hint">Ranges are $/sq ft of wall area including materials + labor (2026 U.S. averages).</div>
+      </div>
+    </div>
+
+    <!-- RESULT CARD -->
+    <div class="card">
+      <!-- MATERIAL RESULT -->
+      <div id="materialResult">
+        <div class="result">
+          <h3>You'll need</h3>
+          <div class="big" id="gallonCount">—</div>
+          <div style="margin-top:14px">
+            <div class="line"><span>Wall area</span><b id="wall">—</b></div>
+            <div class="line"><span>Paintable area (after doors/windows)</span><b id="paintable">—</b></div>
+            <div class="line"><span>Coats</span><b id="coatsOut">—</b></div>
+            <div class="line"><span>Gallons needed (350 sq ft/gal/coat)</span><b id="gallons">—</b></div>
+            <div class="line"><span>Est. paint cost</span><b id="paintCost">—</b></div>
+          </div>
+        </div>
+        <div class="shop">
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Interior paint (1 gal)</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Roller & tray kit</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Painter's tape & drop cloth</span><span class="price">Shop ›</span></a>
+        </div>
+        <p class="aff">Shopping links are affiliate links — supports the site at no cost to you.</p>
+      </div>
+
+      <!-- COST RESULT -->
+      <div id="costResult" style="display:none">
+        <div class="result">
+          <h3>Estimated project cost</h3>
+          <div class="range">
+            <div><div class="lab">Low</div><div class="val" id="cLow">—</div></div>
+            <div class="mid"><div class="lab">Typical</div><div class="val" id="cMid">—</div></div>
+            <div><div class="lab">High</div><div class="val" id="cHigh">—</div></div>
+          </div>
+          <div style="margin-top:16px">
+            <div class="line"><span>Wall area</span><b id="wall2">—</b></div>
+            <div class="line"><span>Typical $/sq ft (materials + labor)</span><b id="psf">—</b></div>
+          </div>
+        </div>
+        <a href="#" class="cta lead" rel="sponsored nofollow" onclick="return false">Get free quotes from local painters →</a>
+        <p class="aff">We connect you with vetted painters. Free, no obligation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUIDE -->
+  <section class="guide">
+    <h2>How this paint calculator works</h2>
+    <p>The math starts with wall area: 2 × (length + width) × ceiling height. For a 12×12 ft room with 8 ft ceilings that's 2 × 24 × 8 = 384 sq ft of wall. We then subtract the openings you won't paint — 21 sq ft per door and 15 sq ft per window — so a room with 1 door and 2 windows leaves 333 sq ft of paintable wall. Most quick calculators skip this step and over-buy.</p>
+    <h2>The 350 sq ft per gallon rule</h2>
+    <p>A gallon of interior paint covers roughly 350 sq ft in one coat on a primed, smooth surface. To find gallons we take paintable area × coats ÷ 350 and round up to the next whole gallon, because you can't buy a partial can. The 333 sq ft room at 2 coats works out to 666 sq ft of coverage, which rounds up to 2 gallons. Textured walls, deep color changes, and porous drywall can drop coverage toward 300 sq ft/gallon, so round up rather than down.</p>
+    <h2>Why two coats is standard</h2>
+    <p>Two coats is the default for almost every interior repaint. A single coat rarely hides the old color or wall patches evenly, and the finish sheen looks blotchy where the roller overlapped. Painting over a similar color in good condition is the main case where one coat can work. When in doubt, plan for two.</p>
+    <h2>How much does interior painting cost in 2026?</h2>
+    <p>Hiring a pro runs about $1.50–$3.25 per square foot of wall for walls-only work, and $2.50–$5.00 per square foot when ceilings and trim are included, materials and labor combined. For our 384 sq ft room that's roughly $576–$1,248 for walls only. The biggest cost swings are ceiling height, trim detail, and how much prep and patching the walls need.</p>
+
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How much paint do I need for a 12×12 room?</dt>
+      <dd>About 2 gallons for two coats — 384 sq ft of wall, 333 sq ft paintable after one door and two windows, ÷ 350 sq ft per gallon. Use the calculator for your exact size.</dd>
+      <dt>How many square feet does a gallon of paint cover?</dt>
+      <dd>Roughly 350 sq ft in one coat on a smooth, primed surface. Textured or porous walls cover less, so round up.</dd>
+      <dt>How much does it cost to paint a room?</dt>
+      <dd>For a standard 12×12 room (384 sq ft of wall), expect roughly $576–$1,248 for walls only, or more with ceiling and trim, depending on local labor rates.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <strong style="color:#fff">BuildTally</strong> — free home-project calculators that don't waste your time.<br><br>
+  Estimates are guidance only, not professional quotes. Some links are affiliate links. © 2026 BuildTally.
+</div></footer>
+
+<!-- SEO STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"How much paint do I need for a 12x12 room?","acceptedAnswer":{"@type":"Answer","text":"About 2 gallons for two coats: 384 sq ft of wall, 333 sq ft paintable after one door and two windows, divided by 350 sq ft per gallon."}},
+    {"@type":"Question","name":"How many square feet does a gallon of paint cover?","acceptedAnswer":{"@type":"Answer","text":"Roughly 350 sq ft in one coat on a smooth, primed surface. Textured or porous walls cover less, so round up."}},
+    {"@type":"Question","name":"How much does it cost to paint a room?","acceptedAnswer":{"@type":"Answer","text":"For a standard 12x12 room (384 sq ft of wall), expect roughly $576 to $1,248 for walls only, or more with ceiling and trim, depending on local labor rates."}}
+  ]
+}
+</script>
+
+<script>
+function setMode(m){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.mode===m));
+  document.getElementById('materialInputs').style.display = m==='material'?'block':'none';
+  document.getElementById('costInputs').style.display    = m==='cost'?'block':'none';
+  document.getElementById('materialResult').style.display= m==='material'?'block':'none';
+  document.getElementById('costResult').style.display    = m==='cost'?'block':'none';
+  calc();
+}
+function money(n){return '$'+Math.round(n).toLocaleString();}
+function calc(){
+  const L=+document.getElementById('len').value||0;
+  const W=+document.getElementById('wid').value||0;
+  const H=+document.getElementById('hgt').value||0;
+  const coats=+document.getElementById('coats').value;
+  const wallArea=2*(L+W)*H;
+  // material
+  const doors=+document.getElementById('doors').value||0;
+  const windows=+document.getElementById('windows').value||0;
+  const paintable=Math.max(0, wallArea - doors*21 - windows*15);
+  const coverage=350;                               // sq ft per gallon per coat
+  const gallons=Math.ceil(paintable*coats/coverage);
+  const paintCost=gallons*38;
+  document.getElementById('wall').textContent=wallArea+' sq ft';
+  document.getElementById('paintable').textContent=paintable+' sq ft';
+  document.getElementById('coatsOut').textContent=coats;
+  document.getElementById('gallons').textContent=gallons;
+  document.getElementById('paintCost').textContent=money(paintCost);
+  document.getElementById('gallonCount').innerHTML=gallons+' <small>gallons</small>';
+  // cost
+  const [lo,mid,hi]=document.getElementById('scope').value.split(',').map(Number);
+  document.getElementById('cLow').textContent=money(wallArea*lo);
+  document.getElementById('cMid').textContent=money(wallArea*mid);
+  document.getElementById('cHigh').textContent=money(wallArea*hi);
+  document.getElementById('wall2').textContent=wallArea+' sq ft';
+  document.getElementById('psf').textContent='$'+mid+'/sq ft';
+}
+calc();
+</script>
+</body>
+</html>

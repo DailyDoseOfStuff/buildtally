@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concrete Slab Calculator (2026) — Bags, Cubic Yards & Cost | BuildTally</title>
+<meta name="description" content="Free concrete slab calculator: get exact 60 lb or 80 lb bag counts, cubic yards of ready-mix, and waste factor, plus a real cost estimate. No signup. Updated 2026.">
+<link rel="canonical" href="https://buildtally.com/concrete-calculator.html">
+<meta property="og:title" content="Concrete Slab Calculator (2026)">
+<meta property="og:description" content="Exact concrete bags, cubic yards + cost to pour your slab. Free, instant, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildtally.com/concrete-calculator.html">
+<style>
+:root{
+  --bg:#0f1419;--card:#fff;--ink:#16202b;--muted:#5b6b7b;--line:#e3e8ee;
+  --brand:#1b8a5a;--brand-d:#136844;--accent:#f4a623;--soft:#f6f8fa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.6}
+header{background:var(--bg);color:#fff;padding:14px 20px}
+header .wrap{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+nav{margin-left:auto;font-size:14px;opacity:.85}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+main{max-width:1040px;margin:0 auto;padding:24px 20px 60px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.5px;margin-bottom:8px}
+.sub{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:680px}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:780px){.app{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.tab{flex:1;padding:10px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px;color:var(--muted);text-align:center}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.row{display:flex;gap:12px}
+.row>div{flex:1}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:15px;font-family:inherit}
+input:focus,select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+.result{background:var(--soft);border-radius:12px;padding:20px;margin-top:6px}
+.result h3{font-size:15px;color:var(--muted);font-weight:600;margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
+.big{font-size:38px;font-weight:800;color:var(--brand-d);letter-spacing:-1px}
+.big small{font-size:16px;color:var(--muted);font-weight:600}
+.line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.line:last-child{border:none}
+.line b{font-weight:700}
+.range{display:flex;gap:10px;margin-top:6px}
+.range div{flex:1;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.range .lab{font-size:12px;color:var(--muted)}
+.range .val{font-size:20px;font-weight:800;color:var(--ink)}
+.range .mid{border-color:var(--brand);background:#f0faf5}
+.cta{display:block;background:var(--accent);color:#1a1300;text-decoration:none;text-align:center;font-weight:700;padding:14px;border-radius:10px;margin-top:18px}
+.cta.lead{background:var(--brand);color:#fff}
+.aff{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+.shop{margin-top:16px}
+.shop a{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);margin-bottom:8px;font-size:14px}
+.shop a:hover{border-color:var(--brand)}
+.shop .price{color:var(--brand-d);font-weight:700}
+section.guide{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:28px}
+section.guide h2{font-size:22px;margin:18px 0 8px}
+section.guide h2:first-child{margin-top:0}
+section.guide p{margin-bottom:10px;color:#2b3a48}
+.faq dt{font-weight:700;margin-top:16px}
+.faq dd{color:#2b3a48}
+footer{background:var(--bg);color:#9fb0c0;font-size:13px;padding:30px 20px;margin-top:40px}
+footer .wrap{max-width:1040px;margin:0 auto}
+footer a{color:#cdd9e4}
+.disc{background:#fff8e9;border:1px solid #f0dca8;border-radius:10px;padding:12px 14px;font-size:13px;color:#6b5618;margin-bottom:20px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Build<span>Tally</span></div>
+  <nav><a href="index.html">Calculators</a><a href="index.html">Guides</a></nav>
+</div></header>
+
+<main>
+  <div class="crumbs"><a href="index.html">Home</a> › <a href="index.html">Concrete</a> › Concrete Slab Calculator</div>
+  <h1>Concrete Slab Calculator</h1>
+  <p class="sub">Enter your slab size to get the exact number of 60 lb or 80 lb concrete bags you need (waste factor included), the cubic yards if you order ready-mix — plus a real-world estimate of what the slab costs to pour or to hire out.</p>
+
+  <div class="disc">Estimates use 2026 U.S. average material and labor prices. Local prices vary — always confirm with a supplier or contractor quote.</div>
+
+  <div class="app">
+    <!-- INPUT CARD -->
+    <div class="card">
+      <div class="tabs">
+        <div class="tab active" data-mode="material" onclick="setMode('material')">🧱 Materials I need</div>
+        <div class="tab" data-mode="cost" onclick="setMode('cost')">💵 Cost to pour/hire</div>
+      </div>
+
+      <div class="row">
+        <div><label>Slab length (ft)</label><input id="len" type="number" value="10" min="1" oninput="calc()"></div>
+        <div><label>Slab width (ft)</label><input id="wid" type="number" value="10" min="1" oninput="calc()"></div>
+      </div>
+
+      <label>Slab thickness</label>
+      <select id="thick" onchange="calc()">
+        <option value="4" selected>4 inches (standard patio/shed)</option>
+        <option value="5">5 inches</option>
+        <option value="6">6 inches (driveway/heavy load)</option>
+      </select>
+
+      <div id="materialInputs">
+        <label>Bag size</label>
+        <select id="bag" onchange="calc()">
+          <option value="0.60" selected>80 lb bag (0.60 cu ft yield)</option>
+          <option value="0.45">60 lb bag (0.45 cu ft yield)</option>
+        </select>
+        <div class="hint">An 80 lb bag yields about 0.60 cu ft; a 60 lb bag about 0.45 cu ft.</div>
+        <label>Waste factor</label>
+        <select id="waste" onchange="calc()">
+          <option value="0.05">5% — clean form, level ground</option>
+          <option value="0.10" selected>10% — typical (recommended)</option>
+          <option value="0.15">15% — rough subgrade / spillage</option>
+        </select>
+      </div>
+
+      <div id="costInputs" style="display:none">
+        <label>Slab finish</label>
+        <select id="finish" onchange="calc()">
+          <option value="6,9,13">Basic gray slab</option>
+          <option value="9,14,20" selected>Broom / finished</option>
+          <option value="14,20,28">Stamped / decorative</option>
+        </select>
+        <div class="hint">Ranges are total $/sq ft including materials + labor (2026 U.S. averages).</div>
+      </div>
+    </div>
+
+    <!-- RESULT CARD -->
+    <div class="card">
+      <!-- MATERIAL RESULT -->
+      <div id="materialResult">
+        <div class="result">
+          <h3>You'll need</h3>
+          <div class="big" id="bagCount">—</div>
+          <div style="margin-top:14px">
+            <div class="line"><span>Slab volume</span><b id="volft">—</b></div>
+            <div class="line"><span>Slab volume (cubic yards)</span><b id="volyd">—</b></div>
+            <div class="line"><span>Bags needed (incl. waste)</span><b id="bags">—</b></div>
+            <div class="line"><span>Ready-mix to order</span><b id="readymix">—</b></div>
+          </div>
+        </div>
+        <div class="shop">
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>60 lb concrete mix bags</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>80 lb concrete mix bags</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Concrete float &amp; edger kit</span><span class="price">Shop ›</span></a>
+        </div>
+        <p class="aff">Shopping links are affiliate links — supports the site at no cost to you.</p>
+      </div>
+
+      <!-- COST RESULT -->
+      <div id="costResult" style="display:none">
+        <div class="result">
+          <h3>Estimated project cost</h3>
+          <div class="range">
+            <div><div class="lab">Low</div><div class="val" id="cLow">—</div></div>
+            <div class="mid"><div class="lab">Typical</div><div class="val" id="cMid">—</div></div>
+            <div><div class="lab">High</div><div class="val" id="cHigh">—</div></div>
+          </div>
+          <div style="margin-top:16px">
+            <div class="line"><span>Slab area</span><b id="area2">—</b></div>
+            <div class="line"><span>Typical $/sq ft (materials + labor)</span><b id="psf">—</b></div>
+          </div>
+        </div>
+        <a href="#" class="cta lead" rel="sponsored nofollow" onclick="return false">Get free quotes from local concrete pros →</a>
+        <p class="aff">We connect you with vetted contractors. Free, no obligation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUIDE -->
+  <section class="guide">
+    <h2>How this concrete calculator works</h2>
+    <p>Concrete volume is just length × width × thickness — but thickness is in inches, so we divide it by 12 to get feet. A 10×10 ft slab at 4" thick is 10 × 10 × (4 ÷ 12) = 33.33 cubic feet, or 33.33 ÷ 27 = 1.23 cubic yards. To get bag counts we divide the volume by what one bag yields, then add a waste factor for spillage and uneven subgrade. Most online calculators skip the waste factor entirely, which is why DIYers come up a bag or two short on pour day.</p>
+    <h2>60 lb vs 80 lb bags</h2>
+    <p>An 80 lb bag of concrete mix yields about 0.60 cubic feet once mixed; a 60 lb bag yields about 0.45 cubic feet. For our default 10×10×4" slab (33.33 cu ft) with a 10% waste factor, that works out to 62 of the 80 lb bags or 82 of the 60 lb bags. Fewer, heavier bags mean less mixing and fewer cold joints, so most people choose 80 lb bags unless lifting is a concern.</p>
+    <h2>When to order ready-mix instead of bagging it</h2>
+    <p>Bagging by hand is fine for small pours, but once you pass roughly 1 cubic yard the bag count gets punishing — our default slab is about 1.25 cubic yards, which is already 62 eighty-pound bags. As a rule of thumb, when your slab is over about 1 cubic yard it is usually worth ordering a ready-mix truck instead of mixing dozens of bags by hand. Order ready-mix rounded up to the nearest 0.25 yard.</p>
+    <h2>How much does a concrete slab cost in 2026?</h2>
+    <p>An installed slab runs about $6–$13 per square foot for a basic gray slab, $9–$20 for a broom or finished surface, and $14–$28 for stamped or decorative concrete, including labor. For our 100 sq ft example slab with a broom finish, that is roughly $900–$2,000 installed. The biggest cost swings are finish type, thickness, and site prep.</p>
+
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How many bags of concrete do I need for a 10×10 slab?</dt>
+      <dd>For a 10×10 ft slab at 4" thick (33.33 cu ft) with a 10% waste factor, about 62 of the 80 lb bags or 82 of the 60 lb bags. Use the calculator for your exact size and thickness.</dd>
+      <dt>How many cubic yards is a 10×10 slab at 4 inches?</dt>
+      <dd>About 1.23 cubic yards (33.33 cu ft ÷ 27). If you order ready-mix, round up to 1.25 yards.</dd>
+      <dt>Should I bag it or order a concrete truck?</dt>
+      <dd>For pours under about 1 cubic yard, bags are usually fine. Above that, a ready-mix truck is faster and avoids cold joints — our 10×10 example is about 1.25 yards, right at that threshold.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <strong style="color:#fff">BuildTally</strong> — free home-project calculators that don't waste your time.<br><br>
+  Estimates are guidance only, not professional quotes. Some links are affiliate links. © 2026 BuildTally.
+</div></footer>
+
+<!-- SEO STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"How many bags of concrete do I need for a 10x10 slab?","acceptedAnswer":{"@type":"Answer","text":"For a 10x10 ft slab at 4 inches thick (33.33 cu ft) with a 10% waste factor, about 62 of the 80 lb bags or 82 of the 60 lb bags."}},
+    {"@type":"Question","name":"How many cubic yards is a 10x10 slab at 4 inches?","acceptedAnswer":{"@type":"Answer","text":"About 1.23 cubic yards (33.33 cu ft divided by 27). If you order ready-mix, round up to 1.25 yards."}},
+    {"@type":"Question","name":"Should I bag it or order a concrete truck?","acceptedAnswer":{"@type":"Answer","text":"For pours under about 1 cubic yard, bags are usually fine. Above that, a ready-mix truck is faster and avoids cold joints."}}
+  ]
+}
+</script>
+
+<script>
+function setMode(m){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.mode===m));
+  document.getElementById('materialInputs').style.display = m==='material'?'block':'none';
+  document.getElementById('costInputs').style.display    = m==='cost'?'block':'none';
+  document.getElementById('materialResult').style.display= m==='material'?'block':'none';
+  document.getElementById('costResult').style.display    = m==='cost'?'block':'none';
+  calc();
+}
+function money(n){return '$'+Math.round(n).toLocaleString();}
+function calc(){
+  const L=+document.getElementById('len').value||0;
+  const W=+document.getElementById('wid').value||0;
+  const t=+document.getElementById('thick').value;
+  const area=L*W;
+  // material
+  const volft=L*W*(t/12);                          // cubic feet
+  const volyd=volft/27;                            // cubic yards
+  const bagYield=+document.getElementById('bag').value;
+  const waste=+document.getElementById('waste').value;
+  const bags=Math.ceil((volft/bagYield)*(1+waste));
+  const readymix=Math.ceil(volyd/0.25)*0.25;       // round up to nearest 0.25 yd
+  document.getElementById('volft').textContent=volft.toFixed(2)+' cu ft';
+  document.getElementById('volyd').textContent=volyd.toFixed(2)+' cu yd';
+  document.getElementById('bags').textContent=bags;
+  document.getElementById('readymix').textContent=readymix.toFixed(2)+' cu yd';
+  document.getElementById('bagCount').innerHTML=bags+' <small>bags</small>';
+  // cost
+  const [lo,mid,hi]=document.getElementById('finish').value.split(',').map(Number);
+  document.getElementById('cLow').textContent=money(area*lo);
+  document.getElementById('cMid').textContent=money(area*mid);
+  document.getElementById('cHigh').textContent=money(area*hi);
+  document.getElementById('area2').textContent=area+' sq ft';
+  document.getElementById('psf').textContent='$'+mid+'/sq ft';
+}
+calc();
+</script>
+</body>
+</html>

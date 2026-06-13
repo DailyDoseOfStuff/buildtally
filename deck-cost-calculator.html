@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deck Cost & Material Calculator (2026) — Boards, Screws & Build Cost | BuildTally</title>
+<meta name="description" content="Free deck calculator: get exact decking boards, screws, and joist counts with waste factor, plus a real cost-to-build estimate. No signup. Updated 2026.">
+<link rel="canonical" href="https://example.com/deck-cost-calculator.html">
+<meta property="og:title" content="Deck Cost & Material Calculator (2026)">
+<meta property="og:description" content="Exact boards, screws, joists + cost to build your deck. Free, instant, no signup.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0f1419;--card:#fff;--ink:#16202b;--muted:#5b6b7b;--line:#e3e8ee;
+  --brand:#1b8a5a;--brand-d:#136844;--accent:#f4a623;--soft:#f6f8fa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.6}
+header{background:var(--bg);color:#fff;padding:14px 20px}
+header .wrap{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+nav{margin-left:auto;font-size:14px;opacity:.85}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+main{max-width:1040px;margin:0 auto;padding:24px 20px 60px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.5px;margin-bottom:8px}
+.sub{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:680px}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:780px){.app{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.tab{flex:1;padding:10px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px;color:var(--muted);text-align:center}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.row{display:flex;gap:12px}
+.row>div{flex:1}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:15px;font-family:inherit}
+input:focus,select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+.result{background:var(--soft);border-radius:12px;padding:20px;margin-top:6px}
+.result h3{font-size:15px;color:var(--muted);font-weight:600;margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
+.big{font-size:38px;font-weight:800;color:var(--brand-d);letter-spacing:-1px}
+.big small{font-size:16px;color:var(--muted);font-weight:600}
+.line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.line:last-child{border:none}
+.line b{font-weight:700}
+.range{display:flex;gap:10px;margin-top:6px}
+.range div{flex:1;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.range .lab{font-size:12px;color:var(--muted)}
+.range .val{font-size:20px;font-weight:800;color:var(--ink)}
+.range .mid{border-color:var(--brand);background:#f0faf5}
+.cta{display:block;background:var(--accent);color:#1a1300;text-decoration:none;text-align:center;font-weight:700;padding:14px;border-radius:10px;margin-top:18px}
+.cta.lead{background:var(--brand);color:#fff}
+.aff{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+.shop{margin-top:16px}
+.shop a{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);margin-bottom:8px;font-size:14px}
+.shop a:hover{border-color:var(--brand)}
+.shop .price{color:var(--brand-d);font-weight:700}
+section.guide{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:28px}
+section.guide h2{font-size:22px;margin:18px 0 8px}
+section.guide h2:first-child{margin-top:0}
+section.guide p{margin-bottom:10px;color:#2b3a48}
+.faq dt{font-weight:700;margin-top:16px}
+.faq dd{color:#2b3a48}
+footer{background:var(--bg);color:#9fb0c0;font-size:13px;padding:30px 20px;margin-top:40px}
+footer .wrap{max-width:1040px;margin:0 auto}
+footer a{color:#cdd9e4}
+.disc{background:#fff8e9;border:1px solid #f0dca8;border-radius:10px;padding:12px 14px;font-size:13px;color:#6b5618;margin-bottom:20px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Build<span>Tally</span></div>
+  <nav><a href="index.html">Calculators</a><a href="index.html">Guides</a></nav>
+</div></header>
+
+<main>
+  <div class="crumbs"><a href="index.html">Home</a> › <a href="index.html">Decking</a> › Deck Calculator</div>
+  <h1>Deck Cost &amp; Material Calculator</h1>
+  <p class="sub">Enter your deck size to get the exact number of boards, screws, and joists you need (waste factor included) — plus a real-world estimate of what the project costs to build or to hire out.</p>
+
+  <div class="disc">Estimates use 2026 U.S. average material and labor prices. Local prices vary — always confirm with a supplier or contractor quote.</div>
+
+  <div class="app">
+    <!-- INPUT CARD -->
+    <div class="card">
+      <div class="tabs">
+        <div class="tab active" data-mode="material" onclick="setMode('material')">🪵 Materials I need</div>
+        <div class="tab" data-mode="cost" onclick="setMode('cost')">💵 Cost to build/hire</div>
+      </div>
+
+      <div class="row">
+        <div><label>Deck length (ft)</label><input id="len" type="number" value="16" min="1" oninput="calc()"></div>
+        <div><label>Deck width (ft)</label><input id="wid" type="number" value="12" min="1" oninput="calc()"></div>
+      </div>
+
+      <div id="materialInputs">
+        <label>Decking board</label>
+        <select id="board" onchange="calc()">
+          <option value="5.5,16,2.85">5.5" × 16 ft pressure-treated ($2.85/ft)</option>
+          <option value="5.5,16,4.20">5.5" × 16 ft cedar ($4.20/ft)</option>
+          <option value="5.5,16,5.10">5.5" × 16 ft composite ($5.10/ft)</option>
+        </select>
+        <div class="hint">Actual board face width is 5.5" for a nominal 6" board.</div>
+        <label>Waste factor</label>
+        <select id="waste" onchange="calc()">
+          <option value="0.10">10% — straight/simple deck</option>
+          <option value="0.15" selected>15% — some angles (recommended)</option>
+          <option value="0.20">20% — diagonal / complex</option>
+        </select>
+      </div>
+
+      <div id="costInputs" style="display:none">
+        <label>Material grade</label>
+        <select id="grade" onchange="calc()">
+          <option value="35,55,80">Pressure-treated (budget)</option>
+          <option value="55,80,110" selected>Composite (mid-range)</option>
+          <option value="80,120,170">Hardwood / premium</option>
+        </select>
+        <div class="hint">Ranges are total $/sq ft including materials + labor (2026 U.S. averages).</div>
+      </div>
+    </div>
+
+    <!-- RESULT CARD -->
+    <div class="card">
+      <!-- MATERIAL RESULT -->
+      <div id="materialResult">
+        <div class="result">
+          <h3>You'll need</h3>
+          <div class="big" id="boardCount">—</div>
+          <div style="margin-top:14px">
+            <div class="line"><span>Deck area</span><b id="area">—</b></div>
+            <div class="line"><span>Decking boards (incl. waste)</span><b id="boards">—</b></div>
+            <div class="line"><span>Deck screws (≈350/100 sq ft)</span><b id="screws">—</b></div>
+            <div class="line"><span>Joists (16" on center)</span><b id="joists">—</b></div>
+            <div class="line"><span>Est. material cost</span><b id="matCost">—</b></div>
+          </div>
+        </div>
+        <div class="shop">
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Composite deck boards (16 ft)</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Exterior deck screws (5 lb)</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Hidden fastener clip kit</span><span class="price">Shop ›</span></a>
+        </div>
+        <p class="aff">Shopping links are affiliate links — supports the site at no cost to you.</p>
+      </div>
+
+      <!-- COST RESULT -->
+      <div id="costResult" style="display:none">
+        <div class="result">
+          <h3>Estimated project cost</h3>
+          <div class="range">
+            <div><div class="lab">Low</div><div class="val" id="cLow">—</div></div>
+            <div class="mid"><div class="lab">Typical</div><div class="val" id="cMid">—</div></div>
+            <div><div class="lab">High</div><div class="val" id="cHigh">—</div></div>
+          </div>
+          <div style="margin-top:16px">
+            <div class="line"><span>Deck area</span><b id="area2">—</b></div>
+            <div class="line"><span>Typical $/sq ft (materials + labor)</span><b id="psf">—</b></div>
+          </div>
+        </div>
+        <a href="#" class="cta lead" rel="sponsored nofollow" onclick="return false">Get free quotes from local deck pros →</a>
+        <p class="aff">We connect you with vetted contractors. Free, no obligation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUIDE -->
+  <section class="guide">
+    <h2>How this deck calculator works</h2>
+    <p>Decking boards are sold by the linear foot, so the math is: deck area ÷ usable board coverage, then add a waste factor for cuts and angles. We assume a standard 5.5" board face. A 16×12 ft deck (192 sq ft) needs about 31 sixteen-foot boards at a 15% waste factor — most online calculators forget the waste factor entirely, which is why DIYers run short. (Run boards across the shorter dimension and reuse offcuts to hit this number; awkward orientations or no offcut reuse can push it higher.)</p>
+    <h2>How much does a deck cost in 2026?</h2>
+    <p>A built deck runs about $35–$80 per square foot for pressure-treated, $55–$110 for composite, and $80–$170 for hardwood, including labor. Materials alone are roughly 40–50% of that. The biggest cost swings are board material, height off the ground, and railing complexity.</p>
+    <h2>DIY or hire a pro?</h2>
+    <p>A ground-level rectangular deck is a realistic DIY project and cuts cost by roughly half. Anything raised, multi-level, or attached to the house for load usually warrants a licensed contractor and a permit. If you want hire quotes, the tool above connects you with local pros.</p>
+
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How many boards do I need for a 12×16 deck?</dt>
+      <dd>About 31 boards of 5.5"×16 ft with a 15% waste factor (192 sq ft, linear-foot method). Use the calculator for your exact size.</dd>
+      <dt>How much does it cost to build a 200 sq ft deck?</dt>
+      <dd>Roughly $7,000–$16,000 built, depending on material and labor rates in your area.</dd>
+      <dt>Should I include a waste factor?</dt>
+      <dd>Yes — 10% for a simple rectangle, 15% typical, 20% for diagonal or complex layouts.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <strong style="color:#fff">BuildTally</strong> — free home-project calculators that don't waste your time.<br><br>
+  Estimates are guidance only, not professional quotes. Some links are affiliate links. © 2026 BuildTally.
+</div></footer>
+
+<!-- SEO STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"How many boards do I need for a 12x16 deck?","acceptedAnswer":{"@type":"Answer","text":"About 31 boards of 5.5 inch by 16 ft with a 15% waste factor (192 sq ft, linear-foot method)."}},
+    {"@type":"Question","name":"How much does it cost to build a 200 sq ft deck?","acceptedAnswer":{"@type":"Answer","text":"Roughly $7,000 to $16,000 built, depending on material and local labor rates."}},
+    {"@type":"Question","name":"Should I include a waste factor?","acceptedAnswer":{"@type":"Answer","text":"Yes, 10% for a simple rectangle, 15% typical, 20% for diagonal or complex layouts."}}
+  ]
+}
+</script>
+
+<script>
+function setMode(m){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.mode===m));
+  document.getElementById('materialInputs').style.display = m==='material'?'block':'none';
+  document.getElementById('costInputs').style.display    = m==='cost'?'block':'none';
+  document.getElementById('materialResult').style.display= m==='material'?'block':'none';
+  document.getElementById('costResult').style.display    = m==='cost'?'block':'none';
+  calc();
+}
+function money(n){return '$'+Math.round(n).toLocaleString();}
+function calc(){
+  const L=+document.getElementById('len').value||0;
+  const W=+document.getElementById('wid').value||0;
+  const area=L*W;
+  // material
+  const [bw,bl,bppf]=document.getElementById('board').value.split(',').map(Number);
+  const waste=+document.getElementById('waste').value;
+  const coverage=(bw/12)*bl;                       // sq ft per board
+  const boards=Math.ceil((area/coverage)*(1+waste));
+  const screws=Math.ceil(area/100*350);
+  const joists=Math.ceil((W/ (16/12))+1);          // 16" OC across width
+  const matCost=boards*bl*bppf + screws*0.06;
+  document.getElementById('area').textContent=area+' sq ft';
+  document.getElementById('boards').textContent=boards;
+  document.getElementById('screws').textContent='~'+screws;
+  document.getElementById('joists').textContent=joists;
+  document.getElementById('matCost').textContent=money(matCost);
+  document.getElementById('boardCount').innerHTML=boards+' <small>boards</small>';
+  // cost
+  const [lo,mid,hi]=document.getElementById('grade').value.split(',').map(Number);
+  document.getElementById('cLow').textContent=money(area*lo);
+  document.getElementById('cMid').textContent=money(area*mid);
+  document.getElementById('cHigh').textContent=money(area*hi);
+  document.getElementById('area2').textContent=area+' sq ft';
+  document.getElementById('psf').textContent='$'+mid+'/sq ft';
+}
+calc();
+</script>
+</body>
+</html>

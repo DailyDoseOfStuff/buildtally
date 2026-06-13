@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flooring Calculator (2026) — Boxes, Square Footage & Install Cost | BuildTally</title>
+<meta name="description" content="Free flooring calculator: get exact boxes of laminate, hardwood, vinyl plank, or tile with waste factor, plus a real installed cost estimate. No signup. Updated 2026.">
+<link rel="canonical" href="https://buildtally.com/flooring-calculator.html">
+<meta property="og:title" content="Flooring Calculator (2026)">
+<meta property="og:description" content="Exact boxes + installed cost for laminate, hardwood, vinyl & tile. Free, instant, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buildtally.com/flooring-calculator.html">
+<style>
+:root{
+  --bg:#0f1419;--card:#fff;--ink:#16202b;--muted:#5b6b7b;--line:#e3e8ee;
+  --brand:#1b8a5a;--brand-d:#136844;--accent:#f4a623;--soft:#f6f8fa;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.6}
+header{background:var(--bg);color:#fff;padding:14px 20px}
+header .wrap{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+nav{margin-left:auto;font-size:14px;opacity:.85}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+main{max-width:1040px;margin:0 auto;padding:24px 20px 60px}
+.crumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted)}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.5px;margin-bottom:8px}
+.sub{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:680px}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:780px){.app{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.tab{flex:1;padding:10px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px;color:var(--muted);text-align:center}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.row{display:flex;gap:12px}
+.row>div{flex:1}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font-size:15px;font-family:inherit}
+input:focus,select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+.result{background:var(--soft);border-radius:12px;padding:20px;margin-top:6px}
+.result h3{font-size:15px;color:var(--muted);font-weight:600;margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px}
+.big{font-size:38px;font-weight:800;color:var(--brand-d);letter-spacing:-1px}
+.big small{font-size:16px;color:var(--muted);font-weight:600}
+.line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.line:last-child{border:none}
+.line b{font-weight:700}
+.range{display:flex;gap:10px;margin-top:6px}
+.range div{flex:1;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.range .lab{font-size:12px;color:var(--muted)}
+.range .val{font-size:20px;font-weight:800;color:var(--ink)}
+.range .mid{border-color:var(--brand);background:#f0faf5}
+.cta{display:block;background:var(--accent);color:#1a1300;text-decoration:none;text-align:center;font-weight:700;padding:14px;border-radius:10px;margin-top:18px}
+.cta.lead{background:var(--brand);color:#fff}
+.aff{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+.shop{margin-top:16px}
+.shop a{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);margin-bottom:8px;font-size:14px}
+.shop a:hover{border-color:var(--brand)}
+.shop .price{color:var(--brand-d);font-weight:700}
+section.guide{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;margin-top:28px}
+section.guide h2{font-size:22px;margin:18px 0 8px}
+section.guide h2:first-child{margin-top:0}
+section.guide p{margin-bottom:10px;color:#2b3a48}
+.faq dt{font-weight:700;margin-top:16px}
+.faq dd{color:#2b3a48}
+footer{background:var(--bg);color:#9fb0c0;font-size:13px;padding:30px 20px;margin-top:40px}
+footer .wrap{max-width:1040px;margin:0 auto}
+footer a{color:#cdd9e4}
+.disc{background:#fff8e9;border:1px solid #f0dca8;border-radius:10px;padding:12px 14px;font-size:13px;color:#6b5618;margin-bottom:20px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Build<span>Tally</span></div>
+  <nav><a href="index.html">Calculators</a><a href="index.html">Guides</a></nav>
+</div></header>
+
+<main>
+  <div class="crumbs"><a href="index.html">Home</a> › <a href="index.html">Flooring</a> › Flooring Calculator</div>
+  <h1>Flooring Calculator</h1>
+  <p class="sub">Enter your room size to get the exact number of boxes you need (waste factor included) for laminate, hardwood, vinyl plank, or tile — plus a real-world estimate of what the floor costs to install or to hire out.</p>
+
+  <div class="disc">Estimates use 2026 U.S. average material and labor prices. Local prices vary — always confirm with a supplier or contractor quote.</div>
+
+  <div class="app">
+    <!-- INPUT CARD -->
+    <div class="card">
+      <div class="tabs">
+        <div class="tab active" data-mode="material" onclick="setMode('material')">📦 Boxes I need</div>
+        <div class="tab" data-mode="cost" onclick="setMode('cost')">💵 Cost to install/hire</div>
+      </div>
+
+      <div class="row">
+        <div><label>Room length (ft)</label><input id="len" type="number" value="15" min="1" oninput="calc()"></div>
+        <div><label>Room width (ft)</label><input id="wid" type="number" value="12" min="1" oninput="calc()"></div>
+      </div>
+
+      <div id="materialInputs">
+        <label>Flooring type</label>
+        <select id="floor" onchange="calc()">
+          <option value="20,3,5,7" selected>Laminate (20 sq ft/box)</option>
+          <option value="20,6,10,15">Hardwood (20 sq ft/box)</option>
+          <option value="24,4,6,9">Vinyl plank (24 sq ft/box)</option>
+          <option value="15,7,12,20">Tile (15 sq ft/box)</option>
+        </select>
+        <div class="hint">Box coverage varies by product — check your specific box label to confirm.</div>
+        <label>Waste factor</label>
+        <select id="waste" onchange="calc()">
+          <option value="0.10" selected>10% — straight / standard layout (recommended)</option>
+          <option value="0.15">15% — diagonal / herringbone</option>
+        </select>
+      </div>
+
+      <div id="costInputs" style="display:none">
+        <label>Flooring type</label>
+        <select id="grade" onchange="calc()">
+          <option value="3,5,7" selected>Laminate</option>
+          <option value="6,10,15">Hardwood</option>
+          <option value="4,6,9">Vinyl plank</option>
+          <option value="7,12,20">Tile</option>
+        </select>
+        <div class="hint">Ranges are total $/sq ft including materials + labor (2026 U.S. averages).</div>
+      </div>
+    </div>
+
+    <!-- RESULT CARD -->
+    <div class="card">
+      <!-- MATERIAL RESULT -->
+      <div id="materialResult">
+        <div class="result">
+          <h3>You'll need</h3>
+          <div class="big" id="boxCount">—</div>
+          <div style="margin-top:14px">
+            <div class="line"><span>Room area</span><b id="area">—</b></div>
+            <div class="line"><span>Area incl. waste</span><b id="areaWaste">—</b></div>
+            <div class="line"><span>Box coverage</span><b id="coverage">—</b></div>
+            <div class="line"><span>Boxes needed</span><b id="boxes">—</b></div>
+            <div class="line"><span>Est. material cost</span><b id="matCost">—</b></div>
+          </div>
+        </div>
+        <div class="shop">
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Flooring planks / boxes</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Underlayment / moisture barrier</span><span class="price">Shop ›</span></a>
+          <a href="#" rel="sponsored nofollow" onclick="return false"><span>Flooring spacers &amp; tapping block</span><span class="price">Shop ›</span></a>
+        </div>
+        <p class="aff">Shopping links are affiliate links — supports the site at no cost to you.</p>
+      </div>
+
+      <!-- COST RESULT -->
+      <div id="costResult" style="display:none">
+        <div class="result">
+          <h3>Estimated installed cost</h3>
+          <div class="range">
+            <div><div class="lab">Low</div><div class="val" id="cLow">—</div></div>
+            <div class="mid"><div class="lab">Typical</div><div class="val" id="cMid">—</div></div>
+            <div><div class="lab">High</div><div class="val" id="cHigh">—</div></div>
+          </div>
+          <div style="margin-top:16px">
+            <div class="line"><span>Room area</span><b id="area2">—</b></div>
+            <div class="line"><span>Typical $/sq ft (materials + labor)</span><b id="psf">—</b></div>
+          </div>
+        </div>
+        <a href="#" class="cta lead" rel="sponsored nofollow" onclick="return false">Get free quotes from local flooring installers →</a>
+        <p class="aff">We connect you with vetted installers. Free, no obligation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUIDE -->
+  <section class="guide">
+    <h2>How this flooring calculator works</h2>
+    <p>Start by measuring your room's length and width in feet and multiplying them for the floor area — a 15×12 ft room is 180 sq ft. Flooring is sold by the box, and each box covers a set number of square feet (20 sq ft for most laminate and hardwood, 24 for vinyl plank, 15 for tile), so the math is: area ÷ box coverage, rounded up to a full box. But you should always add a waste factor first, then round up.</p>
+    <h2>Why you need a waste factor</h2>
+    <p>No floor installs with zero offcuts. You lose material to cuts at walls, doorways, and around obstacles, to occasional defective or damaged planks, and to the staggered seams a good install requires. Use 10% for a standard straight layout and 15% for a diagonal or herringbone pattern, where angled cuts waste considerably more. For a 15×12 ft room (180 sq ft) of laminate at 10% waste, that's 198 sq ft of coverage to buy — which works out to 10 boxes at 20 sq ft each.</p>
+    <h2>Buy full boxes and keep your spares</h2>
+    <p>You can't buy a partial box, so always round up to the next whole box — the calculator does this for you. Keep any leftover planks: they're your repair stock if a board is ever scratched, gouged, or water-damaged, and matching a discontinued floor later is difficult and expensive. A box or so of spares is cheap insurance.</p>
+    <h2>How much does flooring cost in 2026?</h2>
+    <p>Installed (materials + labor), expect roughly $3–$7 per sq ft for laminate, $4–$9 for vinyl plank, $6–$15 for hardwood, and $7–$20 for tile. For our 180 sq ft laminate room that's about $540–$1,260 installed, with a typical figure near $900. The biggest cost swings are the flooring material itself, subfloor prep, and pattern complexity.</p>
+
+    <h2>Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>How many boxes of laminate do I need for a 15×12 room?</dt>
+      <dd>About 10 boxes at 20 sq ft each — that's 180 sq ft plus a 10% waste factor (198 sq ft), rounded up to full boxes. Use the calculator for your exact size and flooring type.</dd>
+      <dt>How much does it cost to install flooring in a 180 sq ft room?</dt>
+      <dd>For laminate, roughly $540–$1,260 installed (about $900 typical), depending on material grade and local labor rates.</dd>
+      <dt>What waste factor should I use for flooring?</dt>
+      <dd>Use 10% for a standard straight layout and 15% for diagonal or herringbone patterns, which require more angled cuts.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <strong style="color:#fff">BuildTally</strong> — free home-project calculators that don't waste your time.<br><br>
+  Estimates are guidance only, not professional quotes. Some links are affiliate links. © 2026 BuildTally.
+</div></footer>
+
+<!-- SEO STRUCTURED DATA -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"How many boxes of laminate do I need for a 15x12 room?","acceptedAnswer":{"@type":"Answer","text":"About 10 boxes at 20 sq ft each, which is 180 sq ft plus a 10% waste factor (198 sq ft) rounded up to full boxes."}},
+    {"@type":"Question","name":"How much does it cost to install flooring in a 180 sq ft room?","acceptedAnswer":{"@type":"Answer","text":"For laminate, roughly $540 to $1,260 installed (about $900 typical), depending on material grade and local labor rates."}},
+    {"@type":"Question","name":"What waste factor should I use for flooring?","acceptedAnswer":{"@type":"Answer","text":"Use 10% for a standard straight layout and 15% for diagonal or herringbone patterns, which require more angled cuts."}}
+  ]
+}
+</script>
+
+<script>
+function setMode(m){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.mode===m));
+  document.getElementById('materialInputs').style.display = m==='material'?'block':'none';
+  document.getElementById('costInputs').style.display    = m==='cost'?'block':'none';
+  document.getElementById('materialResult').style.display= m==='material'?'block':'none';
+  document.getElementById('costResult').style.display    = m==='cost'?'block':'none';
+  calc();
+}
+function money(n){return '$'+Math.round(n).toLocaleString();}
+function calc(){
+  const L=+document.getElementById('len').value||0;
+  const W=+document.getElementById('wid').value||0;
+  const area=L*W;
+  // material
+  const [boxCov,fLo,fMid,fHi]=document.getElementById('floor').value.split(',').map(Number);
+  const waste=+document.getElementById('waste').value;
+  const areaWaste=area*(1+waste);
+  const boxes=Math.ceil(areaWaste/boxCov);
+  const matCost=fMid*areaWaste;
+  document.getElementById('area').textContent=area+' sq ft';
+  document.getElementById('areaWaste').textContent=areaWaste.toFixed(1)+' sq ft';
+  document.getElementById('coverage').textContent=boxCov+' sq ft/box';
+  document.getElementById('boxes').textContent=boxes;
+  document.getElementById('matCost').textContent=money(matCost);
+  document.getElementById('boxCount').innerHTML=boxes+' <small>boxes</small>';
+  // cost
+  const [lo,mid,hi]=document.getElementById('grade').value.split(',').map(Number);
+  document.getElementById('cLow').textContent=money(area*lo);
+  document.getElementById('cMid').textContent=money(area*mid);
+  document.getElementById('cHigh').textContent=money(area*hi);
+  document.getElementById('area2').textContent=area+' sq ft';
+  document.getElementById('psf').textContent='$'+mid+'/sq ft';
+}
+calc();
+</script>
+</body>
+</html>
